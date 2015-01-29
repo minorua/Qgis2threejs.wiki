@@ -1,4 +1,4 @@
-# Samples
+# Demos
 
 ### Features in Development
 * **Mt. Aso**: Polygon overlay, switching layer visibility and adjusting layer opacity  
