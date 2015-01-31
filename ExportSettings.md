@@ -176,8 +176,33 @@ Export Settings
 
 * Z coordinate
 
-  The mode combo box has these items: Z value, Relative to DEM, +"field name", Absolute value, "field name"  
-  Z value doesn't appear if the geometries of the layer has no z coordinates or the layer type is polygon. Only numeric fields are listed in the combo box. ```+"field name"``` means ```DEM + field value (+ addend)```. The unit of the value is that of the project CRS.
+  The mode combo box has these items:
+
+    * Z value
+
+      This doesn't appear if the geometries of the layer has no z coordinates or the layer type is polygon.
+
+    * Relative to DEM
+
+      ```z = Elevation at vertex + addend```
+
+    * +"field name"
+
+      ```z = Elevation at vertex + field value + addend```
+
+      Only numeric fields are listed in the combo box.
+
+    * Absolute value
+
+      ```z = value```
+
+    * "field name"
+
+      ```z = field value + addend```
+
+      Only numeric fields are listed in the combo box.
+
+  The unit of the value is that of the project CRS.
 
 * Style
 
