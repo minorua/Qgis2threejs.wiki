@@ -1,80 +1,239 @@
-Qgis2threejs plugin - version 1.0-dev
-
 Export Settings
----------------
-Settings for DEM and Vector layers had been splitted into two tab pages until version 0.6. Since version 0.7, they have been integrated into a tree widget. You can change their properties with widgets displayed on the right side. There is a combo box to select a template at the top of the dialog. An edit box to select output HTML file path is above the buttons at the bottom. Exporting is done when you press the Run button.
+===============
 
-* Template combo box  
-There are three available templates:
- * Simple3D.html  
- * CustomPlane.html  
-  A plane is added to scene. You can change elevation, color and opacity of the plane with the control panel on the web browser.
- * STLExport.html  
-  This template builds 3D models on the web browser, but doesn't render them. Instead, it has ability to save 3D models in [STL format](http://en.wikipedia.org/wiki/STL_%28file_format%29). You can also save the texture image. The STL format is widely supported by 3DCG softwares such as [Blender](http://www.blender.org/).
+* [Widgets on the Dialog](#Dialog)  
+* [General Settings](#General)  
+    * [Template](#Template)  
+    * [World](#World)  
+    * [Controls](#Controls)  
+* [Layer Settings](#Layer)  
+    * [DEM](#DEM)  
+    * [Additional DEM](#AdditionalDEM)  
+    * [Vector](#Vector)  
+        * [Point](#Point)  
+        * [Line](#Line)  
+        * [Polygon](#Polygon)  
 
-* Tree for settings and property widgets  
-Items with check box are optional. When the current item is optional and not checked, widgets on the right side are disabled. See "General settings and Layer settings" below for details.
 
-* Output HTML file path  
-Some JavaScript files will be output into the same directory as the HTML file. You can leave this empty to output into temporary directory.
 
-### General settings and Layer settings
-#### World
-* Vertical exaggeration  
-Exaggeration degree of terrain. This value also affects height of some 3D objects such as cylinder and extruded polygon. The default value is 1.5.
+## <a name="Dialog"/> Widgets on the Dialog
 
-* Vertical shift  
-Vertical shift for objects. If you want to export terrain of narrow area and high altitude, you should adjust the object positions to be displayed at the center of browser by changing this value. If you set the value to -1000, all objects are shifted down by 1000 (meters).
+  In order from the top:
 
-* Background  
-Sky-like gradient background is selected by default. You can change it to a solid color.
+* Combo box to select a template
 
-#### Controls
-There are two available controls: TrackballControls and OrbitControls. With OrbitControls, you can move and rotate the camera with arrow keys on keyboard. The usage of each control is displayed below the combo box. On the web browser showing exported page, clicking the i button on the bottom left corner or pressing i key shows the usage.
+  Select one from templates with different functions. See [Template](#Template) section.
 
-#### DEM
-Selected DEM layer is used as a reference for z positions of vector objects. You can select DEM layer from 1-band rasters loaded in QGIS. You can also select a flat plane at zero altitude.
+* Tree widget on the left side and a panel with widgets on the right side
 
-##### * Resampling
-* Simple  
-Select DEM resolution from several levels. This resolution is used to resample the DEM, but is not for texture.
+  Items with check box in the tree widget are optional. When the current item is optional and not checked, widgets on the right side are grayed out.
 
- * Surroundings option  
-This option enlarges output terrain by placing terrain blocks around the extent of the map canvas. Size can be selected from odd numbers in the range of 3 to 9. If you select 3, total 9 (=3x3) blocks (a center block and 8 surrounding blocks) will be output. Roughening can be selected from powers of 2 in the range of 1 to 64. If you select 2, grid point spacing is doubled. It means that the number of grid points in the same area becomes 1/4. If map canvas image is selected as the display type, texture image size of each block is maximum 256 x 256.
+* Output HTML file path edit box
 
-* Advanced (quad tree)  
-Multiple resolution export of terrain and texture. Area you want to focus is output in high resolution and the surroundings are output in low resolution. Draw a rectangle on the map canvas to set focus area. Specifying a point is also possible. Resolution of the focus area varies depending on the value of QuadTree height. Grid size of each quadrangle is 64 x 64.
+  Select output HTML file path. Usually, a js file with the same file title that contains whole geometry and image data will be output into the same directory, and some JavaScript library files will be copied to under the directory. Leave this empty to output into temporary directory.
 
-##### * Display type
-You can choose from map canvas image, image file, solid color and wireframe.
+* Run, Close and Help buttons
 
-* Map canvas image  
-Map canvas image is used as it is to texture terrain of main block in simple resampling mode. Each block of surroundings (in simple resampling mode) and quads (in advanced resampling mode) is textured with image rendered with the current layer settings.
+  Exporting starts when you press the Run button.
 
-* Image file  
-Texture with existing image file such as PNG and JPEG file. TIFF is not supported by some browser. See http://en.wikipedia.org/wiki/Comparison_of_web_browsers#Image_format_support for details.
 
-* Solid color, Wireframe  
-Press the button on the right side of the color box and select a color.
 
-You can set transparency with the transparency spinbox. 0 is opaque, and 100 is transparent.
+## <a name="General"/> General Settings
 
-##### * Sides and frame
-Options to add sides and/or frame. Transparency can be changed. If you want to change their colors. please edit the output JS file directly.
 
-#### Additional DEM
-If you want to export more than one DEM, check the checkbox on the left of child items. For example of usage, it may be possible to cover the terrain with supposed terrain surface of a summit level map, or make a 3D heat map.
-Some options that are available in (primary) DEM cannot be used. Resampling mode is limited to simple. Surroundings, sides and frame options are not available.
 
-#### Point, Line and Polygon
-Vector layers are grouped into three types: Point, Line and Polygon.
+### <a name="Template"/> Template
 
-* Z coordinate  
-Height from the surface and fixed value are selectable in all cases. In addition, z coordinate of geometry and field are selectable if available. Z coordinates of polygons cannot be used. The unit is that of the project CRS.
+  Available templates:
 
-* Styles  
-Select a object type from available types of each geometry type. There are some options to set color, transparency, size and so on. The unit of size is that of the project CRS.
+* 3DViewer.html
 
-* Attributes  
-If the export attributes option is checked, attributes of each feature are exported. Attributes are displayed when you click an object on web browser.  
-If a field in the label combobox is selected, a label is displayed above each object and is connected to the object with a line. On web browser, you can hide the labels by pressing L key.
+  This template is a 3D viewer without any additional UI library.
+
+* 3DViewer(dat-gui).html
+
+  This template has a [dat-gui](https://code.google.com/p/dat-gui/) panel, which makes it possible to toggle layer visibility, adjust layer opacity and add a horizontal plane movable in the vertical direction.
+
+* STLExport.html
+
+  This template builds 3D models on the web browser, but doesn't render them. Instead, it has some buttons to save 3D models in [STL format](http://en.wikipedia.org/wiki/STL_%28file_format%29). It also has ability to save the texture image(s).
+
+  The STL format is widely supported by 3DCG softwares such as [Blender](http://www.blender.org/).
+
+
+
+### <a name="World"/> World
+
+* Base size
+
+  Enter a size in 3D world, corresponding to the map canvas width. The default value is 100.
+
+* Vertical exaggeration
+
+  Exaggeration degree of terrain. This value also affects height of 3D objects with volume (except for Sphere, JSON model, Pipe and Cone (Line)). The default value is 1.5.
+
+* Vertical shift
+
+  Vertical shift for all objects. If you want to export terrain of narrow area and high altitude, you should adjust the object positions to be displayed at the center of browser by changing this value. If you set the value to -1000, all objects are shifted down by 1000 in the vertical unit of project CRS.
+
+* Background
+
+  Select either sky-like gradient or a solid color for the background of scene. Default is Sky.
+
+
+
+### <a name="Controls"/> Controls
+
+  Two available controls: OrbitControls, TrackballControls.
+
+  The usage of each control is displayed below the combo box.
+
+
+
+## <a name="Layer"/> Layer Settings
+
+
+
+### <a name="DEM"/> DEM
+
+  You can select a DEM layer from 1-band rasters loaded in QGIS via ```Add Raster Layer``` (using GDAL provider). Selected DEM layer is used as a reference for z positions of vector objects. You can also select a flat plane at zero altitude.
+
+#### Resampling
+
+* Simple
+
+  Select a DEM resolution from several levels. This resolution is used to resample the DEM, but is not for texture.
+
+    * Surroundings option
+
+      This option enlarges output terrain by placing terrain blocks around the main block of the map canvas extent. Size can be selected from odd numbers in the range of 3 to 9. If you select 3, total 9 (=3x3) blocks (a center block and 8 surrounding blocks) will be output. Roughening can be selected from powers of 2 in the range of 1 to 64. If you select 2, grid point spacing is doubled. It means that the number of grid points in the same area becomes 1/4. If map canvas image is selected as the display type, texture image size for each block is maximum 256 x 256.
+
+
+* Advanced (quad tree)
+
+  Multiple resolution DEM export. Area you want to focus is output in high resolution and the surroundings are output in low resolution. Draw a rectangle on the map canvas to set focus area. Specifying a point is also possible. The higher QuadTree height, the higher resolution of the focus area. Grid size of each block is 64 x 64.
+
+#### Display type
+
+  You can choose from map canvas image, layer image, a image file or a solid color.
+
+* Map canvas image
+
+  Map canvas image is used as it is to texture terrain of main block in simple resampling mode. Each block of surroundings (in simple resampling mode) and quads (in advanced resampling mode) is textured with image rendered with the current map settings.
+
+* Layer image
+
+  Each block is textured with image rendered with the selected layer.
+
+* Image file
+
+  Texture with existing image file such as PNG and JPEG file. TIFF is not supported by some browser. See [Image format support](http://en.wikipedia.org/wiki/Comparison_of_web_browsers#Image_format_support) for details.
+
+* Solid color
+
+  Press the button on the right side of the color box and select a color.
+
+**Options**
+
+* Transparency
+
+  Set transparency for the DEM. 0 is opaque, and 100 is transparent.
+
+* Transparent background
+
+  Makes transparent background of the image to be rendered. Checkable with map canvas image and layer image.
+
+* Enable shading
+
+  Adds a shading effect to the DEM.
+
+#### Sides and frame
+
+* Build sides
+
+  This option adds sides and bottom to the terrain. The position of bottom in the 3D world is fixed. You can adjust the height of sides by changing the value of vertical shift option in the World panel. If you want to change color. please edit the output JS file directly.
+
+
+* Build frame
+
+  This option adds frame to the terrain. If you want to change color. please edit the output JS file directly.
+
+
+
+### <a name="AdditionalDEM"/> Additional DEM
+
+  If you want to export more than one DEM, check the checkbox on the left of child items. For example of usage, it may be possible to cover the terrain with supposed terrain surface of a summit level map, or make a 3D heat map.
+
+  Some options that are visible in main DEM page cannot be used. Resampling mode is limited to simple. Surroundings, sides and frame options are not available.
+
+
+
+### <a name="Vector"/> Vector
+
+  Vector layers are grouped into three types: Point, Line and Polygon. Common settings for all vector layers:
+
+* Z coordinate
+
+  The mode combo box has these items: Z value, Relative to DEM, +"field name", Absolute value, "field name"  
+  Z value doesn't appear if the geometries of the layer has no z coordinates or the layer type is polygon. Only numeric fields are listed in the combo box. ```+"field name"``` means ~~~DEM + field value (+ addend)~~~. The unit of the value is that of the project CRS.
+
+* Style
+
+  Usually, there are options to set object color and transparency. Refer to the links below for each object type specific settings. The unit of value for object size is that of the project CRS.
+
+* Feature
+
+  Select the features to be output.
+
+    * All features
+
+      All features of the layer will be exported.
+
+    * Features that intersect with map canvas extent
+
+      Features displayed on the map canvas will be exported.
+
+        * Clip geometries
+
+          This option is available with Line/Polygon layer. If checked, geometries are clipped by the extent of map canvas.
+
+
+* Attribute and label
+
+  If the export attributes option is checked, attributes of features are exported. Attributes are displayed when you click an object on web browser.
+  If a field in the label combobox is selected, a label is displayed above each object and is connected to the object with a line. This combo box is not available when layer type is line.
+
+
+
+#### <a name="Point"/> Point
+
+Point layers in the project are listed as the child items. The following object types are available:
+
+> Sphere, Cylinder, Cube, Cone, Disk, Icon, JSON model
+
+See [Object Types for Point Layer](Point.html) for each object type specific settings.
+
+
+
+#### <a name="Line"/> Line
+
+Line layers in the project are listed as the child items. The following object types are available:
+
+> Line, Pipe, Cone, Profile
+
+See [Object Types for Line Layer](Line.html) for each object type specific settings.
+
+
+
+#### <a name="Polygon"/> Polygon
+
+Polygon layers in the project are listed as the child items. The following object types are available:
+
+> Extruded, Overlay
+
+See [Object Types for Polygon Layer](Polygon.html) for each object type specific settings.
+
+
+
+***
+Qgis2threejs plugin version 1.0-dev
