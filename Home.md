@@ -1,3 +1,17 @@
 # Qgis2threejs plugin
 
-## [Samples](Samples)
+**[Demos](Demos)**
+
+## Documentation
+
+### 1.0-dev
+
+* [ExportSettings](ExportSettings)
+
+* Object Types for Vector Layers
+
+ * [Point Layer](Point)
+
+ * [Line Layer](Line)
+
+ * [Polygon Layer](Polygon)
