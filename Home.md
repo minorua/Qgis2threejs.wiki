@@ -1,10 +1,14 @@
 # Qgis2threejs plugin
 
-**[Demos](Demos)**
+## Demos
+
+[Demos](Demos)
 
 ## Documentation
 
 ### 1.0-dev
+
+* [Short Guide](ShortGuide)
 
 * [Export Settings](ExportSettings)
 
