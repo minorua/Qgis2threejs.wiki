@@ -18,6 +18,8 @@ Export Settings
 
 ## <a name="Dialog"/> Widgets on the Dialog
 
+![dialog image](images/dialog.png)
+
   In order from the top:
 
 * Combo box to select a template
@@ -175,7 +177,7 @@ Export Settings
 * Z coordinate
 
   The mode combo box has these items: Z value, Relative to DEM, +"field name", Absolute value, "field name"  
-  Z value doesn't appear if the geometries of the layer has no z coordinates or the layer type is polygon. Only numeric fields are listed in the combo box. ```+"field name"``` means ~~~DEM + field value (+ addend)~~~. The unit of the value is that of the project CRS.
+  Z value doesn't appear if the geometries of the layer has no z coordinates or the layer type is polygon. Only numeric fields are listed in the combo box. ```+"field name"``` means ```DEM + field value (+ addend)```. The unit of the value is that of the project CRS.
 
 * Style
 

@@ -6,12 +6,12 @@
 
 ### 1.0-dev
 
-* [ExportSettings](ExportSettings)
+* [Export Settings](ExportSettings)
 
-* Object Types for Vector Layers
+  Object Types for Vector Layers
 
- * [Point Layer](Point)
+    * [Point Layer](Point)
 
- * [Line Layer](Line)
+    * [Line Layer](Line)
 
- * [Polygon Layer](Polygon)
+    * [Polygon Layer](Polygon)
