@@ -177,4 +177,4 @@ This page describes object types for point layer, and their specific settings.
 
 
 ***
-Back to [Export Settings](ExportSettings.html) | Qgis2threejs plugin version 1.0-dev
+Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.0-dev
