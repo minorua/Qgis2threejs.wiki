@@ -213,7 +213,7 @@ Point layers in the project are listed as the child items. The following object 
 
 > Sphere, Cylinder, Cube, Cone, Disk, Icon, JSON model
 
-See [Object Types for Point Layer](Point.html) for each object type specific settings.
+See [Object Types for Point Layer](Point) for each object type specific settings.
 
 
 
@@ -223,7 +223,7 @@ Line layers in the project are listed as the child items. The following object t
 
 > Line, Pipe, Cone, Profile
 
-See [Object Types for Line Layer](Line.html) for each object type specific settings.
+See [Object Types for Line Layer](Line) for each object type specific settings.
 
 
 
@@ -233,7 +233,7 @@ Polygon layers in the project are listed as the child items. The following objec
 
 > Extruded, Overlay
 
-See [Object Types for Polygon Layer](Polygon.html) for each object type specific settings.
+See [Object Types for Polygon Layer](Polygon) for each object type specific settings.
 
 
 
