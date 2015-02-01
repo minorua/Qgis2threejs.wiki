@@ -8,171 +8,172 @@ This page has a list of object types for point layer.
 ***
 ## <a name="Sphere"/> Sphere
 
-**three.js geometry class:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [SphereGeoemtry](http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry)
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry">SphereGeoemtry</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<ul>
+<li><p>Radius</p>
+<p>Numerical value.</p></li>
+</ul>
 
-* Radius
+<p><strong>Origin</strong>:</p>
+<p>center of sphere</p>
 
-  Numerical value.
-
-**Origin**:
-
-  center of sphere
+</td></tr></table>
 
 
 
-***
 ## <a name="Cylinder"/> Cylinder
 
-**three.js geometry class:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [CylinderGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry)
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<ul>
+<li><p>Radius</p>
+<p>Numerical value.</p></li>
+<li><p>Height</p>
+<p>Numerical value.</p></li>
+</ul>
 
-* Radius
+<p><strong>Origin</strong>:</p>
+<p>center of bottom (if height > 0)</p>
 
-  Numerical value.
-
-* Height
-
-  Numerical value.
-
-**Origin**:
-
-  center of bottom (if height > 0)
+</td></tr></table>
 
 
-***
+
 ## <a name="Cube"/> Cube
 
-**three.js geometry class:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [CubeGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/CubeGeometry)
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CubeGeometry">CubeGeometry</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<ul>
+<li><p>Width</p>
+<p>Numerical value.</p></li>
+<li><p>Depth</p>
+<p>Numerical value.</p></li>
+<li><p>Height</p>
+<p>Numerical value.</p></li>
+</ul>
 
-* Width
+<p><strong>Origin</strong>:</p>
+<p>center of bottom (if height > 0)</p>
 
-  Numerical value.
-
-* Depth
-
-  Numerical value.
-
-* Height
-
-  Numerical value.
-
-**Origin**:
-
-  center of bottom (if height > 0)
+</td></tr></table>
 
 
 
-***
 ## <a name="Cone"/> Cone
 
-**three.js geometry class:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [CylinderGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry)
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
+<p><strong>Settings</strong>:</p>
 
-**Settings**:
+<ul>
+<li><p>Radius</p>
+<p>Numerical value.</p></li>
+<li><p>Height</p>
+<p>Numerical value.</p></li>
+</ul>
 
-* Radius
+<p><strong>Origin</strong>:</p>
+<p>center of bottom (if height > 0)</p>
 
-  Numerical value.
-
-* Height
-
-  Numerical value.
-
-**Origin**:
-
-  center of bottom (if height > 0)
+</td></tr></table>
 
 
 
-***
 ## <a name="Disk"/> Disk
 
-**three.js geometry class:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [CylinderGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry)
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<ul>
+<li><p>Radius</p>
+<p>Numerical value.</p></li>
+<li><p>Dip</p>
+<p>In degrees.</p></li>
+<li><p>Dip direction</p>
+<p>In degrees.</p></li>
+</ul>
 
-* Radius
+<p><strong>Origin</strong>:</p>
+<p>center of disk  </p>
 
-  Numerical value.
-
-* Dip
-
-  In degrees.
-
-* Dip direction
-
-  In degrees.
-
-**Origin**:
-
-  center of disk  
+</td></tr></table>
 
 
 
-***
 ## <a name="Icon"/> Icon
 
-**three.js object class:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [Sprite](http://threejs.org/docs/#Reference/Objects/Sprite)
+<p><strong>three.js object class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Objects/Sprite">Sprite</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<ul>
+<li><p>Image file</p>
+<p>File path.</p></li>
+<li><p>Scale</p>
+<p>Numerical value.</p></li>
+</ul>
 
-* Image file
+<p><strong>Origin</strong>:</p>
+<p>center of image</p>
 
-  File path.
-
-* Scale
-
-  Numerical value.
-
-
-
-**Origin**:
-
-  center of image
+</td></tr></table>
 
 
 
-***
 ## <a name="JSON"/> JSON model
 
-**Settings**:
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-* JSON file
+<p><strong>Settings</strong>:</p>
+<ul>
+<li><p>JSON file</p>
+<p>File path.</p></li>
+<li><p>Scale</p>
+<p>Numerical value.</p></li>
+<li><p>Rotation (x)</p>
+<p>In degrees.</p></li>
+<li><p>Rotation (z)</p>
+<p>In degrees.</p></li>
+</ul>
 
-  File path.
+<p><strong>Origin</strong>:</p>
+<p>origin of model</p>
 
-* Scale
-
-  Numerical value.
-
-* Rotation (x)
-
-  In degrees.
-
-* Rotation (z)
-
-  In degrees.
-
-
-**Origin**:
-
-  origin of model
+</td></tr></table>
 
 
 

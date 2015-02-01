@@ -5,61 +5,76 @@ This page has a list of object types for line layer.
 
 [Line](#Line) | [Pipe](#Pipe) | [Cone](#Cone) | [Profile](#Profile)
 
-
 ***
 ## <a name="Line"/> Line
 
-**three.js object class:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [Line](http://threejs.org/docs/#Reference/Objects/Line)
+<p><strong>three.js object class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Objects/Line">Line</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<p>no specific settings</p>
 
-  no specific settings
+</td></tr></table>
 
 
 
-***
 ## <a name="Pipe"/> Pipe
 
-**three.js geometry classes:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [CylinderGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry) and
-  [SphereGeoemtry](http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry)
+<p><strong>three.js geometry classes:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a> and
+  <a href="http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry">SphereGeoemtry</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<ul>
+<li><p>Radius</p>
+<p>Numerical value.</p></li>
+</ul>
 
-* Radius
-
-  Numerical value.
+</td></tr></table>
 
 
 
-***
 ## <a name="Cone"/> Cone
 
-**three.js geometry class:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [SphereGeoemtry](http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry)
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<ul>
+<li><p>Radius</p>
+<p>Numerical value.</p></li>
+</ul>
 
-* Radius
-
-  Numerical value.
+</td></tr></table>
 
 
 
-***
 ## <a name="Profile"/> Profile
 
-**three.js geometry class:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [PlaneGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry)
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry">PlaneGeometry</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<p>no specific settings</p>
 
-  no specific settings
+</td></tr></table>
+
 
 
 ***

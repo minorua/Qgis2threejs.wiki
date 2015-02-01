@@ -8,28 +8,38 @@ This page has a list of object types for polygon layer.
 ***
 ## <a name="Extruded"/> Extruded
 
-**three.js geometry class:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [ExtrudeGeometry](http://threejs.org/docs/#Reference/Extras.Geometries/ExtrudeGeometry)
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/ExtrudeGeometry">ExtrudeGeometry</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<ul>
+<li><p>Height</p>
+<p>Numerical value.</p></li>
+</ul>
 
-* Height
-
-  Numerical value.
+</td></tr></table>
 
 
 
-***
 ## <a name="Overlay"/> Overlay
 
-**three.js classes:**
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
 
-  [Geometry](http://threejs.org/docs/#Reference/Core/Geometry) and [Line](http://threejs.org/docs/#Reference/Objects/Line)
+<p><strong>three.js classes:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Core/Geometry">Geometry</a> and <a href="http://threejs.org/docs/#Reference/Objects/Line">Line</a></p>
 
-**Settings**:
+<p><strong>Settings</strong>:</p>
+<ul>
+<li>Border color</li>
+</ul>
 
-* Border color
+</td></tr></table>
 
 
 
