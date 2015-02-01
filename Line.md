@@ -1,7 +1,7 @@
 Object Types for Line Layer
 ============================
 
-This page describes object types for line layer, and their specific settings.
+This page has a list of object types for line layer.
 
 [Line](#Line) | [Pipe](#Pipe) | [Cone](#Cone) | [Profile](#Profile)
 

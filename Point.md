@@ -1,7 +1,7 @@
 Object Types for Point Layer
 ============================
 
-This page describes object types for point layer, and their specific settings.
+This page has a list of object types for point layer.
 
 [Sphere](#Sphere) | [Cylinder](#Cylinder) | [Cube](#Cube) | [Cone](#Cone) | [Disk](#Disk) | [Icon](#Icon) | [JSON model](#JSON)
 

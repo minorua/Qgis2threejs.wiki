@@ -141,9 +141,9 @@ Export Settings
 
   Set transparency for the DEM. 0 is opaque, and 100 is transparent.
 
-* Transparent background
+* Transparent background / Enable transparency
 
-  Makes transparent background of the image to be rendered. Checkable with map canvas image and layer image.
+  Makes transparent background of the image to be rendered (with map canvas image or layer image) or enables transparency of the image file effectively. Uncheckable with solid color.
 
 * Enable shading
 

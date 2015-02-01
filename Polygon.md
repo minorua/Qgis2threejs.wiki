@@ -1,7 +1,7 @@
 Object Types for Polygon Layer
 ==============================
 
-This page describes object types for polygon layer, and their specific settings.
+This page has a list of object types for polygon layer.
 
 [Extruded](#Extruded) | [Overlay](#Overlay)
 
