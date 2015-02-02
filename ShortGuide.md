@@ -3,11 +3,11 @@ Short Guide
 
 1. Open the QGIS plugin dialog (```Plugins > Manage and install plugins...```), and then install Qgis2threejs plugin.
 
-2. Load a DEM layer and any other layers into QGIS, and set the project CRS to a projected coordinate system (the unit should be the same as that of DEM values).
+2. Load a raster DEM file using `Add Raster Layer` and any other layers into QGIS, and set the project CRS to a projected coordinate system (the unit should be the same as that of DEM values).
 
 3. Zoom to your favorite place, and click the plugin button in the web toolbar. ![plugin icon](images/icon.png)
 
-4. Select the DEM layer and click Run button in the dialog.
+4. Click Run button in the dialog.
 
   ![dialog image](images/dialog.png)
 

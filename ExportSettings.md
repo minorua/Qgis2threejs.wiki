@@ -72,11 +72,21 @@ Export Settings
 
 * Vertical exaggeration
 
-  Exaggeration degree of terrain. This value also affects height of 3D objects with volume (except for Sphere, JSON model, Pipe and Cone (Line)). The default value is 1.5.
+  Vertical exaggeration factor. This value affects terrain shape and z positions of all vector 3D objects. This also affects 3D object height of some object types with volume. Object types to be affected:
+
+  > Point   : Cylinder, Cube, Cone  
+  > Polygon : Extruded  
+
+  3D objects of these types have volume, but their heights aren't affected by this factor:
+
+  > Point : Sphere, JSON model  
+  > Line  : Pipe, Cone  
+
+  The default value is 1.5.
 
 * Vertical shift
 
-  Vertical shift for all objects. If you want to export terrain of narrow area and high altitude, you should adjust the object positions to be displayed at the center of browser by changing this value. If you set the value to -1000, all objects are shifted down by 1000 in the vertical unit of project CRS.
+  Vertical shift for all objects. If you want to export terrain of narrow area and high altitude, you should adjust the object positions to be displayed at the center of browser by changing this value. If you set the value to -1000, all objects are shifted down by 1000 in the unit of project CRS.
 
 * Background
 
@@ -98,7 +108,7 @@ Export Settings
 
 ### <a name="DEM"/> DEM
 
-  You can select a DEM layer from 1-band rasters loaded in QGIS via ```Add Raster Layer``` (using GDAL provider). Selected DEM layer is used as a reference for z positions of vector objects. You can also select a flat plane at zero altitude.
+  You can select a DEM layer from 1-band rasters loaded in QGIS using `Add Raster Layer` (GDAL provider). Selected DEM layer is used as a reference for z positions of vector objects. You can also select a flat plane at zero altitude.
 
 #### Resampling
 
@@ -108,7 +118,7 @@ Export Settings
 
     * Surroundings option
 
-      This option enlarges output terrain by placing terrain blocks around the main block of the map canvas extent. Size can be selected from odd numbers in the range of 3 to 9. If you select 3, total 9 (=3x3) blocks (a center block and 8 surrounding blocks) will be output. Roughening can be selected from powers of 2 in the range of 1 to 64. If you select 2, grid point spacing is doubled. It means that the number of grid points in the same area becomes 1/4. If map canvas image is selected as the display type, texture image size for each block is maximum 256 x 256.
+      This option enlarges output DEM by placing DEM blocks around the main block of the map canvas extent. Size can be selected from odd numbers in the range of 3 to 9. If you select 3, total 9 (=3x3) blocks (a center block and 8 surrounding blocks) will be output. Roughening can be selected from powers of 2 in the range of 1 to 64. If you select 2, grid point spacing is doubled. It means that the number of grid points in the same area becomes 1/4. If map canvas image is selected as the display type, texture image size for each block is maximum 256 x 256.
 
 
 * Advanced (quad tree)
@@ -121,7 +131,7 @@ Export Settings
 
 * Map canvas image
 
-  Map canvas image is used as it is to texture terrain of main block in simple resampling mode. Each block of surroundings (in simple resampling mode) and quads (in advanced resampling mode) is textured with image rendered with the current map settings.
+  Map canvas image is used as it is to texture the main DEM block in simple resampling mode. Each block of surroundings (in simple resampling mode) and quads (in advanced resampling mode) is textured with image rendered with the current map settings.
 
 * Layer image
 
@@ -153,12 +163,12 @@ Export Settings
 
 * Build sides
 
-  This option adds sides and bottom to the terrain. The position of bottom in the 3D world is fixed. You can adjust the height of sides by changing the value of vertical shift option in the World panel. If you want to change color. please edit the output JS file directly.
+  This option adds sides and bottom to the DEM. The position of bottom in the 3D world is fixed. You can adjust the height of sides by changing the value of vertical shift option in the World panel. If you want to change color. please edit the output JS file directly.
 
 
 * Build frame
 
-  This option adds frame to the terrain. If you want to change color. please edit the output JS file directly.
+  This option adds frame to the DEM. If you want to change color. please edit the output JS file directly.
 
 
 
@@ -184,21 +194,21 @@ Export Settings
 
     * Relative to DEM
 
-      ```z = Elevation at vertex + addend```
+      `z = Elevation at vertex + addend`
 
     * +"field name"
 
-      ```z = Elevation at vertex + field value + addend```
+      `z = Elevation at vertex + field value + addend`
 
       Only numeric fields are listed in the combo box.
 
     * Absolute value
 
-      ```z = value```
+      `z = value`
 
     * "field name"
 
-      ```z = field value + addend```
+      `z = field value + addend`
 
       Only numeric fields are listed in the combo box.
 
@@ -228,6 +238,7 @@ Export Settings
 * Attribute and label
 
   If the export attributes option is checked, attributes of features are exported. Attributes are displayed when you click an object on web browser.
+
   If a field in the label combobox is selected, a label is displayed above each object and is connected to the object with a line. This combo box is not available when layer type is line.
 
 
@@ -238,7 +249,7 @@ Point layers in the project are listed as the child items. The following object 
 
 > Sphere, Cylinder, Cube, Cone, Disk, Icon, JSON model
 
-See [Object Types for Point Layer](Point) for each object type specific settings.
+See [Vector](#Vector) for common settings and [Object Types for Point Layer](Point) for each object type specific settings.
 
 
 
@@ -248,7 +259,7 @@ Line layers in the project are listed as the child items. The following object t
 
 > Line, Pipe, Cone, Profile
 
-See [Object Types for Line Layer](Line) for each object type specific settings.
+See [Vector](#Vector) for common settings and [Object Types for Line Layer](Line) for each object type specific settings.
 
 
 
@@ -258,7 +269,7 @@ Polygon layers in the project are listed as the child items. The following objec
 
 > Extruded, Overlay
 
-See [Object Types for Polygon Layer](Polygon) for each object type specific settings.
+See [Vector](#Vector) for common settings and [Object Types for Polygon Layer](Polygon) for each object type specific settings.
 
 
 
