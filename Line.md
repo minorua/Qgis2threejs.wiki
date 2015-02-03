@@ -76,7 +76,7 @@ This page has a list of object types for line layer.
 </td></tr></table>
 
 
-一部の画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html) (gazo1, dem)を利用して作成しました.
+一部の画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html) (ort, gazo1, dem)を利用して作成しました.
 
 ***
 Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.0-dev
