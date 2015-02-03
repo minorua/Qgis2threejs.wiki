@@ -9,7 +9,7 @@ This page has a list of object types for line layer.
 ## <a name="Line"/> Line
 
 <table><tr><td width="256">
-<img src="images/no_image.png">
+<img src="images/line/Line.png">
 </td><td>
 
 <p><strong>three.js object class:</strong></p>
@@ -25,7 +25,7 @@ This page has a list of object types for line layer.
 ## <a name="Pipe"/> Pipe
 
 <table><tr><td width="256">
-<img src="images/no_image.png">
+<img src="images/line/Pipe.png">
 </td><td>
 
 <p><strong>three.js geometry classes:</strong></p>
@@ -45,7 +45,7 @@ This page has a list of object types for line layer.
 ## <a name="Cone"/> Cone
 
 <table><tr><td width="256">
-<img src="images/no_image.png">
+<img src="images/line/Cone.png">
 </td><td>
 
 <p><strong>three.js geometry class:</strong></p>
@@ -64,7 +64,7 @@ This page has a list of object types for line layer.
 ## <a name="Profile"/> Profile
 
 <table><tr><td width="256">
-<img src="images/no_image.png">
+<img src="images/line/Profile.png">
 </td><td>
 
 <p><strong>three.js geometry class:</strong></p>
@@ -76,6 +76,7 @@ This page has a list of object types for line layer.
 </td></tr></table>
 
 
+一部の画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html) (gazo1, dem)を利用して作成しました.
 
 ***
 Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.0-dev

@@ -9,7 +9,7 @@ This page has a list of object types for point layer.
 ## <a name="Sphere"/> Sphere
 
 <table><tr><td width="256">
-<img src="images/no_image.png">
+<img src="images/point/Sphere.png">
 </td><td>
 
 <p><strong>three.js geometry class:</strong></p>
@@ -31,7 +31,7 @@ This page has a list of object types for point layer.
 ## <a name="Cylinder"/> Cylinder
 
 <table><tr><td width="256">
-<img src="images/no_image.png">
+<img src="images/point/Cylinder.png">
 </td><td>
 
 <p><strong>three.js geometry class:</strong></p>
@@ -55,7 +55,7 @@ This page has a list of object types for point layer.
 ## <a name="Cube"/> Cube
 
 <table><tr><td width="256">
-<img src="images/no_image.png">
+<img src="images/point/Cube.png">
 </td><td>
 
 <p><strong>three.js geometry class:</strong></p>
@@ -81,7 +81,7 @@ This page has a list of object types for point layer.
 ## <a name="Cone"/> Cone
 
 <table><tr><td width="256">
-<img src="images/no_image.png">
+<img src="images/point/Cone.png">
 </td><td>
 
 <p><strong>three.js geometry class:</strong></p>
@@ -105,7 +105,7 @@ This page has a list of object types for point layer.
 ## <a name="Disk"/> Disk
 
 <table><tr><td width="256">
-<img src="images/no_image.png">
+<img src="images/point/Disk.png">
 </td><td>
 
 <p><strong>three.js geometry class:</strong></p>
@@ -176,6 +176,7 @@ This page has a list of object types for point layer.
 </td></tr></table>
 
 
+一部の画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html) (gazo1, dem)を利用して作成しました.
 
 ***
 Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.0-dev
