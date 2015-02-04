@@ -94,7 +94,7 @@ Export Settings
 
 * Display of coordinates
 
-  If the `Latitude and longitude (WGS84)` option is selected, coordinates of clicked position on the web browser are displayed in longitude and latitude (WGS84). If [Proj4js](https://github.com/proj4js/proj4js) doesn't support current project CRS, this option cannot be used.
+  If the `Latitude and longitude (WGS84)` option is selected, coordinates of clicked position on a 3D object are displayed in longitude and latitude (WGS84). If [Proj4js](https://github.com/proj4js/proj4js) doesn't support current project CRS, this option cannot be used.
 
 
 
