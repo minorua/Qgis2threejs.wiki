@@ -8,6 +8,8 @@ This page has a list of object types for polygon layer.
 ***
 ## <a name="Extruded"/> Extruded
 
+Extruded polygon with specified height, color and transparency
+
 <table><tr><td width="256">
 <img src="images/polygon/Extruded.png">
 </td><td>
@@ -26,6 +28,8 @@ This page has a list of object types for polygon layer.
 
 
 ## <a name="Overlay"/> Overlay
+
+Overlay of main DEM with specified color, border color and transparency
 
 <table><tr><td width="256">
 <img src="images/polygon/Overlay.png">

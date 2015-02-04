@@ -19,3 +19,5 @@
     * [Line Layer](Line)
 
     * [Polygon Layer](Polygon)
+
+* [Plugin Settings](PluginSettings)

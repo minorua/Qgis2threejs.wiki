@@ -8,6 +8,8 @@ This page has a list of object types for point layer.
 ***
 ## <a name="Sphere"/> Sphere
 
+Sphere with specified radius, color and transparency
+
 <table><tr><td width="256">
 <img src="images/point/Sphere.png">
 </td><td>
@@ -29,6 +31,8 @@ This page has a list of object types for point layer.
 
 
 ## <a name="Cylinder"/> Cylinder
+
+Cylinder with specified radius, height, color and transparency
 
 <table><tr><td width="256">
 <img src="images/point/Cylinder.png">
@@ -53,6 +57,8 @@ This page has a list of object types for point layer.
 
 
 ## <a name="Cube"/> Cube
+
+Cube with specified width, depth, height, color and transparency
 
 <table><tr><td width="256">
 <img src="images/point/Cube.png">
@@ -80,6 +86,8 @@ This page has a list of object types for point layer.
 
 ## <a name="Cone"/> Cone
 
+Cone with specified radius, height, color and transparency
+
 <table><tr><td width="256">
 <img src="images/point/Cone.png">
 </td><td>
@@ -104,6 +112,8 @@ This page has a list of object types for point layer.
 
 ## <a name="Disk"/> Disk
 
+Disk with specified radius, orientation, color and transparency
+
 <table><tr><td width="256">
 <img src="images/point/Disk.png">
 </td><td>
@@ -116,7 +126,7 @@ This page has a list of object types for point layer.
 <li><p>Radius</p>
 <p>Numerical value.</p></li>
 <li><p>Dip</p>
-<p>In degrees.</p></li>
+<p>In degrees. See <a href="http://en.wikipedia.org/wiki/Strike_and_dip">http://en.wikipedia.org/wiki/Strike_and_dip</a>.</p></li>
 <li><p>Dip direction</p>
 <p>In degrees.</p></li>
 </ul>
@@ -129,6 +139,8 @@ This page has a list of object types for point layer.
 
 
 ## <a name="Icon"/> Icon
+
+Image which always faces towards the camera
 
 <table><tr><td width="256">
 <img src="images/no_image.png">
