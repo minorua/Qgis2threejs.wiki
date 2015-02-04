@@ -12,11 +12,11 @@ This page has a list of object types for line layer.
 <img src="images/line/Line.png">
 </td><td>
 
-<p><strong>three.js object class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Objects/Line">Line</a></p>
-
 <p><strong>Specific settings</strong>:</p>
 <p>no specific settings</p>
+
+<p><strong>three.js object class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Objects/Line">Line</a></p>
 
 </td></tr></table>
 
@@ -30,15 +30,15 @@ Places a cylinder to each line segment and a sphere to each joint.
 <img src="images/line/Pipe.png">
 </td><td>
 
-<p><strong>three.js geometry classes:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a> and
-  <a href="http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry">SphereGeoemtry</a></p>
-
 <p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Radius</p>
 <p>Numerical value.</p></li>
 </ul>
+
+<p><strong>three.js geometry classes:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a> and
+  <a href="http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry">SphereGeoemtry</a></p>
 
 </td></tr></table>
 
@@ -52,14 +52,14 @@ Places a cone to each line segment. Top of cone towards forward direction.
 <img src="images/line/Cone.png">
 </td><td>
 
-<p><strong>three.js geometry class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
-
 <p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Radius</p>
 <p>Numerical value.</p></li>
 </ul>
+
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
 </td></tr></table>
 
@@ -73,11 +73,11 @@ Makes a vertical plane between each line segment and zero elevation.
 <img src="images/line/Profile.png">
 </td><td>
 
-<p><strong>three.js geometry class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry">PlaneGeometry</a></p>
-
 <p><strong>Specific settings</strong>:</p>
 <p>no specific settings</p>
+
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry">PlaneGeometry</a></p>
 
 </td></tr></table>
 

@@ -14,9 +14,6 @@ Sphere with specified radius, color and transparency
 <img src="images/point/Sphere.png">
 </td><td>
 
-<p><strong>three.js geometry class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry">SphereGeoemtry</a></p>
-
 <p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Radius</p>
@@ -25,6 +22,9 @@ Sphere with specified radius, color and transparency
 
 <p><strong>Origin</strong>:</p>
 <p>center of sphere</p>
+
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry">SphereGeoemtry</a></p>
 
 </td></tr></table>
 
@@ -38,9 +38,6 @@ Cylinder with specified radius, height, color and transparency
 <img src="images/point/Cylinder.png">
 </td><td>
 
-<p><strong>three.js geometry class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
-
 <p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Radius</p>
@@ -51,6 +48,9 @@ Cylinder with specified radius, height, color and transparency
 
 <p><strong>Origin</strong>:</p>
 <p>center of bottom (if height > 0)</p>
+
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
 </td></tr></table>
 
@@ -63,9 +63,6 @@ Cube with specified width, depth, height, color and transparency
 <table><tr><td width="256">
 <img src="images/point/Cube.png">
 </td><td>
-
-<p><strong>three.js geometry class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CubeGeometry">CubeGeometry</a></p>
 
 <p><strong>Specific settings</strong>:</p>
 <ul>
@@ -80,6 +77,9 @@ Cube with specified width, depth, height, color and transparency
 <p><strong>Origin</strong>:</p>
 <p>center of bottom (if height > 0)</p>
 
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CubeGeometry">CubeGeometry</a></p>
+
 </td></tr></table>
 
 
@@ -92,8 +92,6 @@ Cone with specified radius, height, color and transparency
 <img src="images/point/Cone.png">
 </td><td>
 
-<p><strong>three.js geometry class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 <p><strong>Specific settings</strong>:</p>
 
 <ul>
@@ -105,6 +103,9 @@ Cone with specified radius, height, color and transparency
 
 <p><strong>Origin</strong>:</p>
 <p>center of bottom (if height > 0)</p>
+
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
 </td></tr></table>
 
@@ -118,21 +119,21 @@ Disk with specified radius, orientation, color and transparency
 <img src="images/point/Disk.png">
 </td><td>
 
-<p><strong>three.js geometry class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
-
 <p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Radius</p>
 <p>Numerical value.</p></li>
 <li><p>Dip</p>
-<p>In degrees. See <a href="http://en.wikipedia.org/wiki/Strike_and_dip">http://en.wikipedia.org/wiki/Strike_and_dip</a>.</p></li>
+<p>In degrees. See <a href="http://en.wikipedia.org/wiki/Strike_and_dip">Strike and dip - Wikipedia</a>.</p></li>
 <li><p>Dip direction</p>
 <p>In degrees.</p></li>
 </ul>
 
 <p><strong>Origin</strong>:</p>
 <p>center of disk  </p>
+
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
 </td></tr></table>
 
@@ -146,9 +147,6 @@ Image which always faces towards the camera
 <img src="images/no_image.png">
 </td><td>
 
-<p><strong>three.js object class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Objects/Sprite">Sprite</a></p>
-
 <p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Image file</p>
@@ -159,6 +157,9 @@ Image which always faces towards the camera
 
 <p><strong>Origin</strong>:</p>
 <p>center of image</p>
+
+<p><strong>three.js object class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Objects/Sprite">Sprite</a></p>
 
 </td></tr></table>
 
