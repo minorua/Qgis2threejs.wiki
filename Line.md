@@ -15,7 +15,7 @@ This page has a list of object types for line layer.
 <p><strong>three.js object class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Objects/Line">Line</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <p>no specific settings</p>
 
 </td></tr></table>
@@ -34,7 +34,7 @@ Places a cylinder to each line segment and a sphere to each joint.
 <p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a> and
   <a href="http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry">SphereGeoemtry</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Radius</p>
 <p>Numerical value.</p></li>
@@ -55,7 +55,7 @@ Places a cone to each line segment. Top of cone towards forward direction.
 <p><strong>three.js geometry class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Radius</p>
 <p>Numerical value.</p></li>
@@ -76,7 +76,7 @@ Makes a vertical plane between each line segment and zero elevation.
 <p><strong>three.js geometry class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/PlaneGeometry">PlaneGeometry</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <p>no specific settings</p>
 
 </td></tr></table>

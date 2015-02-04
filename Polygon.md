@@ -17,7 +17,7 @@ Extruded polygon with specified height, color and transparency
 <p><strong>three.js geometry class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/ExtrudeGeometry">ExtrudeGeometry</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Height</p>
 <p>Numerical value.</p></li>
@@ -38,7 +38,7 @@ Overlay of main DEM with specified color, border color and transparency
 <p><strong>three.js classes:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Core/Geometry">Geometry</a> and <a href="http://threejs.org/docs/#Reference/Objects/Line">Line</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <ul>
 <li>Border color</li>
 </ul>

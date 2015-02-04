@@ -17,7 +17,7 @@ Sphere with specified radius, color and transparency
 <p><strong>three.js geometry class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/SphereGeometry">SphereGeoemtry</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Radius</p>
 <p>Numerical value.</p></li>
@@ -41,7 +41,7 @@ Cylinder with specified radius, height, color and transparency
 <p><strong>three.js geometry class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Radius</p>
 <p>Numerical value.</p></li>
@@ -67,7 +67,7 @@ Cube with specified width, depth, height, color and transparency
 <p><strong>three.js geometry class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CubeGeometry">CubeGeometry</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Width</p>
 <p>Numerical value.</p></li>
@@ -94,7 +94,7 @@ Cone with specified radius, height, color and transparency
 
 <p><strong>three.js geometry class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 
 <ul>
 <li><p>Radius</p>
@@ -121,7 +121,7 @@ Disk with specified radius, orientation, color and transparency
 <p><strong>three.js geometry class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Radius</p>
 <p>Numerical value.</p></li>
@@ -149,7 +149,7 @@ Image which always faces towards the camera
 <p><strong>three.js object class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Objects/Sprite">Sprite</a></p>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>Image file</p>
 <p>File path.</p></li>
@@ -170,7 +170,7 @@ Image which always faces towards the camera
 <img src="images/no_image.png">
 </td><td>
 
-<p><strong>Settings</strong>:</p>
+<p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>JSON file</p>
 <p>File path.</p></li>
