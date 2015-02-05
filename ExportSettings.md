@@ -32,7 +32,7 @@ Export Settings
 
 * Output HTML file path edit box
 
-  Select output HTML file path. Usually, a js file with the same file title that contains whole geometry and image data will be output into the same directory, and some JavaScript library files will be copied to under the directory. Leave this empty to output into temporary directory.
+  Select output HTML file path. Usually, a js file with the same file title that contains whole geometry and image data are output into the same directory, and some JavaScript library files are copied to under the directory. Leave this empty to output into temporary directory. Temporary files are removed when you exit the QGIS application.
 
 * Run, Close and Help buttons
 
@@ -68,7 +68,7 @@ Export Settings
 
 * Base size
 
-  Enter a size in 3D world, corresponding to the map canvas width. The default value is 100.
+  Enter a size in 3D world that corresponds to the map canvas width. The default value is 100.
 
 * Vertical exaggeration
 
@@ -77,7 +77,7 @@ Export Settings
   > Point   : Cylinder, Cube, Cone  
   > Polygon : Extruded  
 
-  3D objects of these types have volume, but their heights aren't affected by this factor:
+  3D objects of the following types have volume, but their heights aren't affected by this factor:
 
   > Point : Sphere, JSON model  
   > Line  : Pipe, Cone  
@@ -122,7 +122,7 @@ Export Settings
 
     * Surroundings option
 
-      This option enlarges output DEM by placing DEM blocks around the main block of the map canvas extent. Size can be selected from odd numbers in the range of 3 to 9. If you select 3, total 9 (=3x3) blocks (a center block and 8 surrounding blocks) will be output. Roughening can be selected from powers of 2 in the range of 1 to 64. If you select 2, grid point spacing is doubled. It means that the number of grid points in the same area becomes 1/4. If map canvas image is selected as the display type, texture image size for each block is maximum 256 x 256.
+      This option enlarges output DEM by placing DEM blocks around the main block of the map canvas extent. Size can be selected from odd numbers in the range of 3 to 9. If you select 3, total 9 (=3x3) blocks (a center block and 8 surrounding blocks) are output. Roughening can be selected from powers of 2 in the range of 1 to 64. If you select 2, grid point spacing is doubled. It means that the number of grid points in the same area becomes 1/4. If map canvas image is selected as the display type, texture image size for each block is maximum 256 x 256.
 
 
 * Advanced (quad tree)
@@ -135,7 +135,7 @@ Export Settings
 
 * Map canvas image
 
-  Map canvas image is used as it is to texture the main DEM block in simple resampling mode. Each block of surroundings (in simple resampling mode) and quads (in advanced resampling mode) is textured with image rendered with the current map settings.
+  Map canvas image is used to texture the main DEM block in simple resampling mode. Each block of surroundings (in simple resampling mode) and quads (in advanced resampling mode) is textured with image rendered with the current map settings.
 
 * Layer image
 
@@ -167,12 +167,12 @@ Export Settings
 
 * Build sides
 
-  This option adds sides and bottom to the DEM. The position of bottom in the 3D world is fixed. You can adjust the height of sides by changing the value of vertical shift option in the World panel. If you want to change color. please edit the output JS file directly.
+  This option adds sides and bottom to the DEM. The z position of bottom in the 3D world is fixed. You can adjust the height of sides by changing the value of vertical shift option in the World panel. If you want to change color, please edit the output JS file directly.
 
 
 * Build frame
 
-  This option adds frame to the DEM. If you want to change color. please edit the output JS file directly.
+  This option adds frame to the DEM. If you want to change color, please edit the output JS file directly.
 
 
 
@@ -180,7 +180,7 @@ Export Settings
 
   If you want to export more than one DEM, check the checkbox on the left of child items. For example of usage, it may be possible to cover the terrain with supposed terrain surface of a summit level map, or make a 3D heat map.
 
-  Some options that are visible in main DEM page cannot be used. Resampling mode is limited to simple. Surroundings, sides and frame options are not available.
+  Some options that are visible in main DEM panel cannot be used. Resampling mode is limited to simple. Surroundings, sides and frame options are not available.
 
 
 
@@ -228,11 +228,11 @@ Export Settings
 
     * All features
 
-      All features of the layer will be exported.
+      All features of the layer are exported.
 
     * Features that intersect with map canvas extent
 
-      Features displayed on the map canvas will be exported.
+      Features displayed on the map canvas are exported.
 
         * Clip geometries
 
