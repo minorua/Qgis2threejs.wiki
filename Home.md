@@ -6,7 +6,7 @@
 
 ## Documentation
 
-### 1.0-dev
+### Version 1.0
 
 * [Short Guide](ShortGuide)
 
