@@ -56,11 +56,11 @@ Export Settings
 
   This template has a [dat-gui](https://code.google.com/p/dat-gui/) panel, which makes it possible to toggle layer visibility, adjust layer opacity and add a horizontal plane movable in the vertical direction.
 
-* STLExport.html
+* FileExport.html
 
-  This template builds 3D models on the web browser, but doesn't render them. Instead, it has some buttons to save 3D models in [STL format](http://en.wikipedia.org/wiki/STL_%28file_format%29). It also has ability to save the texture image(s).
+  This template builds 3D models on the web browser, but doesn't render them. Instead, it has some buttons to save 3D models in [STL format](http://en.wikipedia.org/wiki/STL_%28file_format%29), [Wavrefront OBJ format](http://en.wikipedia.org/wiki/Wavefront_.obj_file) or [COLLADA format](http://en.wikipedia.org/wiki/COLLADA). It also has ability to save the texture image(s).
 
-  The STL format is widely supported by 3DCG softwares such as [Blender](http://www.blender.org/).
+  Those formats are widely supported by 3DCG softwares such as [Blender](http://www.blender.org/).
 
 
 
@@ -278,4 +278,4 @@ See [Vector](#Vector) for common settings and [Object Types for Polygon Layer](P
 
 
 ***
-Qgis2threejs plugin version 1.0
+Qgis2threejs plugin version 1.1

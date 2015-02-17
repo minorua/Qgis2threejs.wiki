@@ -85,4 +85,4 @@ Makes a vertical plane between each line segment and zero elevation.
 一部の画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html) (ort, gazo1, dem), [国土数値情報](http://nlftp.mlit.go.jp/ksj/) (河川データ, 国土交通省)を利用して作成しました.
 
 ***
-Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.0
+Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.1
