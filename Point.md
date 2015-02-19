@@ -141,6 +141,8 @@ Disk with specified radius, orientation, color and transparency
 
 ## <a name="Icon"/> Icon
 
+**A bug reported: Icon doesn't work with version 1.0/1.1.**
+
 Image which always faces towards the camera
 
 <table><tr><td width="256">
@@ -189,7 +191,7 @@ Image which always faces towards the camera
 </td></tr></table>
 
 
-�ꕔ�̉摜��[�n���@�^�C��](http://portal.cyberjapan.jp/help/development/ichiran.html) (gazo1, dem)�𗘗p���č쐬���܂���.
+一部の画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html) (gazo1, dem)を利用して作成しました.
 
 ***
 Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.1
