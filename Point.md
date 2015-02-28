@@ -141,8 +141,6 @@ Disk with specified radius, orientation, color and transparency
 
 ## <a name="Icon"/> Icon
 
-**A bug reported: Icon doesn't work with version 1.0/1.1.**
-
 Image which always faces towards the camera
 
 <table><tr><td width="256">
