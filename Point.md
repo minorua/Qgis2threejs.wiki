@@ -3,7 +3,7 @@ Object Types for Point Layer
 
 This page has a list of object types for point layer.
 
-[Sphere](#Sphere) | [Cylinder](#Cylinder) | [Cube](#Cube) | [Cone](#Cone) | [Disk](#Disk) | [Icon](#Icon) | [JSON model](#JSON)
+[Sphere](#Sphere) | [Cylinder](#Cylinder) | [Box](#Box) | [Cone](#Cone) | [Disk](#Disk) | [Icon](#Icon) | [JSON model](#JSON)
 
 ***
 ## <a name="Sphere"/> Sphere
@@ -56,9 +56,9 @@ Cylinder with specified radius, height, color and transparency
 
 
 
-## <a name="Cube"/> Cube
+## <a name="Box"/> Box
 
-Cube with specified width, depth, height, color and transparency
+Box with specified width, depth, height, color and transparency
 
 <table><tr><td width="256">
 <img src="images/point/Cube.png">
@@ -78,7 +78,7 @@ Cube with specified width, depth, height, color and transparency
 <p>center of bottom (if height > 0)</p>
 
 <p><strong>three.js geometry class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CubeGeometry">CubeGeometry</a></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/BoxGeometry">BoxGeometry</a></p>
 
 </td></tr></table>
 
