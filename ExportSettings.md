@@ -278,4 +278,4 @@ See [Vector](#Vector) for common settings and [Object Types for Polygon Layer](P
 
 
 ***
-Qgis2threejs plugin version 1.1
+Qgis2threejs plugin version 1.2

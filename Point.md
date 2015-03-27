@@ -1,9 +1,7 @@
 Object Types for Point Layer
 ============================
 
-This page has a list of object types for point layer.
-
-[Sphere](#Sphere) | [Cylinder](#Cylinder) | [Box](#Box) | [Cone](#Cone) | [Disk](#Disk) | [Icon](#Icon) | [JSON model](#JSON)
+[Sphere](#Sphere) | [Cylinder](#Cylinder) | [Box](#Box) | [Cone](#Cone) | [Disk](#Disk) | [Icon](#Icon) | [JSON model](#JSON) | [COLLADA model](#COLLADA)
 
 ***
 ## <a name="Sphere"/> Sphere
@@ -179,6 +177,35 @@ Image which always faces towards the camera
 <p>Numerical value.</p></li>
 <li><p>Rotation (x)</p>
 <p>In degrees.</p></li>
+<li><p>Rotation (y)</p>
+<p>In degrees.</p></li>
+<li><p>Rotation (z)</p>
+<p>In degrees.</p></li>
+</ul>
+
+<p><strong>Origin</strong>:</p>
+<p>origin of model</p>
+
+</td></tr></table>
+
+
+
+## <a name="COLLADA"/> COLLADA model
+
+<table><tr><td width="256">
+<img src="images/no_image.png">
+</td><td>
+
+<p><strong>Specific settings</strong>:</p>
+<ul>
+<li><p>COLLADA file</p>
+<p>File path (.dae).</p></li>
+<li><p>Scale</p>
+<p>Numerical value.</p></li>
+<li><p>Rotation (x)</p>
+<p>In degrees.</p></li>
+<li><p>Rotation (y)</p>
+<p>In degrees.</p></li>
 <li><p>Rotation (z)</p>
 <p>In degrees.</p></li>
 </ul>
@@ -192,4 +219,4 @@ Image which always faces towards the camera
 一部の画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html) (gazo1, dem)を利用して作成しました.
 
 ***
-Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.1
+Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.2

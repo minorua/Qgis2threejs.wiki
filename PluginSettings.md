@@ -6,4 +6,4 @@ Plugin Settings
   If you want to open web browser other than default browser, use this option.
 
 ***
-Qgis2threejs plugin version 1.1
+Qgis2threejs plugin version 1.2
