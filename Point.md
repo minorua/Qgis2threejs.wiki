@@ -199,7 +199,7 @@ Image which always faces towards the camera
 <p><strong>Specific settings</strong>:</p>
 <ul>
 <li><p>COLLADA file</p>
-<p>File path (.dae).</p></li>
+<p>File path (.dae). If the model has texture images, they need to be copied to the destination directory manually.</p></li>
 <li><p>Scale</p>
 <p>Numerical value.</p></li>
 <li><p>Rotation (x)</p>
