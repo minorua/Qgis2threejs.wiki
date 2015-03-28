@@ -79,7 +79,7 @@ Export Settings
 
   3D objects of the following types have volume, but their heights aren't affected by this factor:
 
-  > Point : Sphere, JSON model  
+  > Point : Sphere, JSON model, COLLADA model  
   > Line  : Pipe, Cone  
 
   The default value is 1.5.
@@ -251,7 +251,7 @@ Export Settings
 
 Point layers in the project are listed as the child items. The following object types are available:
 
-> Sphere, Cylinder, Cube, Cone, Disk, Icon, JSON model
+> Sphere, Cylinder, Cube, Cone, Disk, Icon, JSON model, COLLADA model
 
 See [Vector](#Vector) for common settings and [Object Types for Point Layer](Point) for each object type specific settings.
 
