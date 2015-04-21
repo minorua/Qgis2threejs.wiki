@@ -1,6 +1,9 @@
 # Demos
 
 ### Features in Development
+* **Forest basins**: Polygon overlay with texture  
+ [![image - Forest basins in Japan](images/forest_basin.png)](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/forest_basin/slope.html)  
+ Sources: Geospatial Information Authority of Japan. [GSI Tiles](http://portal.cyberjapan.jp/help/development/ichiran.html) (Orthophoto and DEM tile)  
 
 ### With Released Versions
 
@@ -16,7 +19,7 @@
 
 * **Mt. Aso**: Polygon overlay, switching layer visibility and adjusting layer opacity  
  [![image - Mt. Aso](images/mt_aso.png)](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/aso-zan/aso-zan.html)  
- Sources: Geospatial Information Authority of Japan. [GSI Maps](http://portal.cyberjapan.jp/help/development/ichiran.html) (standard map, shaded relief and DEM tile) / Geological Survey of Japan, AIST. [Seamless digital geological map of Japan 1: 200,000](https://gbank.gsj.jp/seamless/)  [![(CC BY-ND 2.1 JP)](images/ccbynd_s.png)](http://creativecommons.org/licenses/by-nd/2.1/jp/)  
+ Sources: Geospatial Information Authority of Japan. [GSI Tiles](http://portal.cyberjapan.jp/help/development/ichiran.html) (standard map, shaded relief and DEM tile) / Geological Survey of Japan, AIST. [Seamless digital geological map of Japan 1: 200,000](https://gbank.gsj.jp/seamless/)  [![(CC BY-ND 2.1 JP)](images/ccbynd_s.png)](http://creativecommons.org/licenses/by-nd/2.1/jp/)  
 
 * **Mt. Fuji (With Vector Data)**: This is test data. Shaded relief map made with SRTM data.  
 [No image](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/Qgis2threejsTest/dat-gui.html)
