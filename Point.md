@@ -216,7 +216,7 @@ Image which always faces towards the camera
 </td></tr></table>
 
 
-一部の画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html) (gazo1, dem)を利用して作成しました.
+一部の画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/) (gazo1, dem)を利用して作成しました.
 
 ***
 Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.2

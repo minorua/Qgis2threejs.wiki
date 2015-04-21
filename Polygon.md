@@ -44,7 +44,7 @@ Overlay of main DEM with specified color, border color and transparency
 </td></tr></table>
 
 
-画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/ichiran.html) (ort, dem), OpenStreetMap (© OpenStreetMap contributors, [License](http://www.openstreetmap.org/copyright)), [国土数値情報](http://nlftp.mlit.go.jp/ksj/) (土砂災害危険箇所データ, 岡山県提供資料)を利用して作成しました.
+画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/) (ort, dem), OpenStreetMap (© OpenStreetMap contributors, [License](http://www.openstreetmap.org/copyright)), [国土数値情報](http://nlftp.mlit.go.jp/ksj/) (土砂災害危険箇所データ, 岡山県提供資料)を利用して作成しました.
 
 ***
 Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.2
