@@ -80,7 +80,8 @@ Makes a vertical plane between each line segment and zero elevation.
 </td></tr></table>
 
 
-一部の画像は[地理院タイル](http://portal.cyberjapan.jp/help/development/) (ort, gazo1, dem), [国土数値情報](http://nlftp.mlit.go.jp/ksj/) (河川データ, 国土交通省)を利用して作成しました.
+Images were created with [GSI Tiles](http://portal.cyberjapan.jp/help/development/) (ort, gazo1, dem) and [National Land Numerical Information](http://nlftp.mlit.go.jp/ksj/) (Rivers. MILT of Japan).
+
 
 ***
 Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.2
