@@ -15,4 +15,4 @@ Short Guide
 
 
 ***
-Qgis2threejs plugin version 1.2
+Qgis2threejs plugin version 1.3

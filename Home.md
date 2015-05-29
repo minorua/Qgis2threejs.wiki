@@ -6,13 +6,13 @@
 
 ## Documentation
 
-### Version 1.2
+### Version 1.3
 
 * [Short Guide](ShortGuide)
 
 * [Export Settings](ExportSettings)
 
-  Object Types for Vector Layers
+* Object Types
 
     * [Point Layer](Point)
 
@@ -20,4 +20,8 @@
 
     * [Polygon Layer](Polygon)
 
+* [3D Viewer](3DViewer)
+
 * [Plugin Settings](PluginSettings)
+
+    * [Optional Features](Plugins)

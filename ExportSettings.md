@@ -26,17 +26,39 @@ Export Settings
 
   Select one from templates with different functions. See [Template](#Template) section.
 
-* Tree widget on the left side and a panel with widgets on the right side
+* Tree widget on the left side and panel with widgets on the right side
 
   Items with check box in the tree widget are optional. When the current item is optional and not checked, widgets on the right side are grayed out.
 
 * Output HTML file path edit box
 
-  Select output HTML file path. Usually, a js file with the same file title that contains whole geometry and image data are output into the same directory, and some JavaScript library files are copied to under the directory. Leave this empty to output into temporary directory. Temporary files are removed when you exit the QGIS application.
+  Select output HTML file path. Usually, a js file with the same file title that contains whole data of geometries and images is output into the same directory, and some JavaScript library files are copied to under the directory. Leave this empty to output into temporary directory. Temporary files are removed when you close the QGIS application.
+
+* Settings button
+
+  Pop-up menu with the following menu items is shown:
+
+  * Load Settings
+
+      Loads export settings from a settings file.
+
+  * Save Settings As
+
+      Saves export settings to a settings file. Default file extension is `.qto3settings`.
+
+  * Clear Settings
+
+      Clears current export settings.
+
+  * Plugin Settings
+
+      Shows [Plugin Settings](PluginSettings) dialog.
 
 * Run, Close and Help buttons
 
-  Exporting starts when you press the Run button.
+  Exporting starts when you press the Run button. When the exporting has been done, the exported page will be opened in web browser. At this time, export settings are automatically saved to a file under the same directory as the project file if you are working with a project file. Later the export settings of the project will be automatically loaded into the plugin.
+
+  Pressing the Help button will open the local document with default web browser.
 
 
 
@@ -80,7 +102,7 @@ Export Settings
   3D objects of the following types have volume, but their heights aren't affected by this factor:
 
   > Point : Sphere, JSON model, COLLADA model  
-  > Line  : Pipe, Cone  
+  > Line  : Pipe, Cone, Box  
 
   The default value is 1.5.
 
@@ -94,13 +116,13 @@ Export Settings
 
 * Display of coordinates
 
-  If the `Latitude and longitude (WGS84)` option is selected, coordinates of clicked position on a 3D object are displayed in longitude and latitude (WGS84). If [Proj4js](https://github.com/proj4js/proj4js) doesn't support current project CRS, this option cannot be used.
+  If the `Latitude and longitude (WGS84)` option is selected, coordinates of clicked position on a 3D object are displayed in longitude and latitude (WGS84). If [Proj4js](https://github.com/proj4js/proj4js) doesn't support current project CRS, this option is disabled.
 
 
 
 ### <a name="Controls"/> Controls
 
-  Two available controls: OrbitControls, TrackballControls.
+  Two available controls: [OrbitControls](https://raw.githubusercontent.com/minorua/Qgis2threejs/master/js/threejs/controls/OrbitControls.txt), [TrackballControls](https://raw.githubusercontent.com/minorua/Qgis2threejs/master/js/threejs/controls/TrackballControls.txt).
 
   The usage of each control is displayed below the combo box.
 
@@ -112,7 +134,7 @@ Export Settings
 
 ### <a name="DEM"/> DEM
 
-  You can select a DEM layer from 1-band rasters loaded in QGIS using `Add Raster Layer` (GDAL provider). Selected DEM layer is used as a reference for z positions of vector objects. You can also select a flat plane at zero altitude.
+  You can select a DEM layer from 1-band rasters loaded in QGIS using `Add Raster Layer` (GDAL provider). Selected DEM layer is used as the reference for z positions of vector objects. You can also select a flat plane at zero altitude.
 
 #### Resampling
 
@@ -139,7 +161,7 @@ Export Settings
 
 * Layer image
 
-  Each block is textured with image rendered with the selected layer.
+  Each block is textured with image rendered with the selected layer(s).
 
 * Image file
 
@@ -147,13 +169,17 @@ Export Settings
 
 * Solid color
 
-  Press the button on the right side of the color box and select a color.
+  To select a color, press the button on the right side.
 
 **Options**
 
+* Resolution
+
+  Increases (or decreases) the size of image applied to each DEM block. This option is enabled when either `Map canvas image` or `Layer image` is selected. You can select a ratio to map canvas size from 50, 100, 200 and 400 (%). Image size in pixels follows the percent.
+
 * Transparency
 
-  Set transparency for the DEM. 0 is opaque, and 100 is transparent.
+  Sets transparency for the DEM. 0 is opaque, and 100 is transparent.
 
 * Transparent background / Enable transparency
 
@@ -162,6 +188,11 @@ Export Settings
 * Enable shading
 
   Adds a shading effect to the DEM.
+
+#### Clip
+
+  Clips the DEM with a polygon layer. If you have polygon layer of the area that elevation data exist or the area of a drainage basin, you might want to use this option.
+
 
 #### Sides and frame
 
@@ -178,9 +209,9 @@ Export Settings
 
 ### <a name="AdditionalDEM"/> Additional DEM
 
-  If you want to export more than one DEM, check the checkbox on the left of child items. For example of usage, it may be possible to cover the terrain with supposed terrain surface of a summit level map, or make a 3D heat map.
+  If you want to export more than one DEM, check the checkbox on the left of child item you want. For example of usage, it may be possible to cover the terrain with supposed terrain surface of a summit level map, or make a 3D heat map.
 
-  Some options that are visible in main DEM panel cannot be used. Resampling mode is limited to simple. Surroundings, sides and frame options are not available.
+  Some options that are available in main DEM panel cannot be used. Resampling mode is limited to simple. Surroundings, sides and frame options are not available.
 
 
 
@@ -241,7 +272,7 @@ Export Settings
 
 * Attribute and label
 
-  If the export attributes option is checked, attributes of features are exported. Attributes are displayed when you click an object on web browser.
+  If the export attributes option is checked, attributes are exported with feature geometries. Attributes are displayed when you click an object on web browser.
 
   If a field in the label combobox is selected, a label is displayed above each object and is connected to the object with a line. This combo box is not available when layer type is line.
 
@@ -251,7 +282,7 @@ Export Settings
 
 Point layers in the project are listed as the child items. The following object types are available:
 
-> Sphere, Cylinder, Cube, Cone, Disk, Icon, JSON model, COLLADA model
+> Sphere, Cylinder, Cone, Box, Disk, Icon, JSON model, COLLADA model
 
 See [Vector](#Vector) for common settings and [Object Types for Point Layer](Point) for each object type specific settings.
 
@@ -261,7 +292,7 @@ See [Vector](#Vector) for common settings and [Object Types for Point Layer](Poi
 
 Line layers in the project are listed as the child items. The following object types are available:
 
-> Line, Pipe, Cone, Profile
+> Line, Pipe, Cone, Box, Profile
 
 See [Vector](#Vector) for common settings and [Object Types for Line Layer](Line) for each object type specific settings.
 
@@ -278,4 +309,4 @@ See [Vector](#Vector) for common settings and [Object Types for Polygon Layer](P
 
 
 ***
-Qgis2threejs plugin version 1.2
+Qgis2threejs plugin version 1.3

@@ -1,7 +1,7 @@
 Object Types for Point Layer
 ============================
 
-[Sphere](#Sphere) | [Cylinder](#Cylinder) | [Box](#Box) | [Cone](#Cone) | [Disk](#Disk) | [Icon](#Icon) | [JSON model](#JSON) | [COLLADA model](#COLLADA)
+[Sphere](#Sphere) | [Cylinder](#Cylinder) | [Cone](#Cone) | [Box](#Box) | [Disk](#Disk) | [Icon](#Icon) | [JSON model](#JSON) | [COLLADA model](#COLLADA)
 
 ***
 ## <a name="Sphere"/> Sphere
@@ -54,6 +54,33 @@ Cylinder with specified radius, height, color and transparency
 
 
 
+## <a name="Cone"/> Cone
+
+Cone with specified radius, height, color and transparency
+
+<table><tr><td width="256">
+<img src="images/point/Cone.png">
+</td><td>
+
+<p><strong>Specific settings</strong>:</p>
+
+<ul>
+<li><p>Radius</p>
+<p>Numerical value.</p></li>
+<li><p>Height</p>
+<p>Numerical value.</p></li>
+</ul>
+
+<p><strong>Origin</strong>:</p>
+<p>center of bottom (if height > 0)</p>
+
+<p><strong>three.js geometry class:</strong></p>
+<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
+
+</td></tr></table>
+
+
+
 ## <a name="Box"/> Box
 
 Box with specified width, depth, height, color and transparency
@@ -77,33 +104,6 @@ Box with specified width, depth, height, color and transparency
 
 <p><strong>three.js geometry class:</strong></p>
 <p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/BoxGeometry">BoxGeometry</a></p>
-
-</td></tr></table>
-
-
-
-## <a name="Cone"/> Cone
-
-Cone with specified radius, height, color and transparency
-
-<table><tr><td width="256">
-<img src="images/point/Cone.png">
-</td><td>
-
-<p><strong>Specific settings</strong>:</p>
-
-<ul>
-<li><p>Radius</p>
-<p>Numerical value.</p></li>
-<li><p>Height</p>
-<p>Numerical value.</p></li>
-</ul>
-
-<p><strong>Origin</strong>:</p>
-<p>center of bottom (if height > 0)</p>
-
-<p><strong>three.js geometry class:</strong></p>
-<p><a href="http://threejs.org/docs/#Reference/Extras.Geometries/CylinderGeometry">CylinderGeometry</a></p>
 
 </td></tr></table>
 
@@ -219,4 +219,4 @@ Image which always faces towards the camera
 
 
 ***
-Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.2
+Back to [Export Settings](ExportSettings) | Qgis2threejs plugin version 1.3
