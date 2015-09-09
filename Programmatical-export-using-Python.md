@@ -10,7 +10,7 @@ Procedure:
 1. Open a project and click the Qgis2threejs button in the web tool bar to open the plugin dialog.
 2. Configure the export settings.
 3. Click the Run button to see the export on the web browser and check that the the settings are good.
-4. Open the plugin dialog again, click the settings button at the bottom-left corner, and then save the export settings to a file (file extension is `.qto3settings`).
+4. Open the plugin dialog again. Click the settings button at the bottom-left corner, and then save the export settings to a file (file extension is `.qto3settings`).
 
 ### Step 2
 You are ready to play with Python. Let's open the QGIS Python console. Maybe you need QGIS whose version >= 2.6???
@@ -20,14 +20,24 @@ from PyQt4.QtCore import QSize
 from qgis.core import QgsMapSettings, QgsRectangle
 from Qgis2threejs.api import RotatedRect, ExportSettings, exportToThreeJS
 
-# Create an export settings object
-export_settings = ExportSettings()
-
 # Path to the prepared .qto3settings file
 settings_path = "D:/example.qto3settings"
-#from os.path import expanduser
-#home = expanduser("~")
 
+# Places to export
+places = [(u"Kyoto", QgsPoint(135.7555, 35.0210)),
+          (u"Osaka", QgsPoint(135.5199, 34.6863)),
+          (u"Nara", QgsPoint(135.8329, 34.6852)),
+          (u"Ehime", QgsPoint(132.7657, 33.8416))]
+
+# Coordinate Transformer
+wgs84 = QgsCoordinateReferenceSystem(4326, QgsCoordinateReferenceSystem.EpsgCrsId)
+utm53 = QgsCoordinateReferenceSystem(3099, QgsCoordinateReferenceSystem.EpsgCrsId)
+transform = QgsCoordinateTransform(wgs84, utm53)
+
+# TODO: Make sure that project CRS is EPSG:3099.
+
+# Create an export settings object
+export_settings = ExportSettings()
 export_settings.loadSettingsFromFile(settings_path)
 
 # Map settings
@@ -41,18 +51,13 @@ outputSize = mapSettings.outputSize()
 # mapSettings.setOutputSize(outputSize)
 # TODO: add layers
 
-# Places to export, size of extent and rotation
-places = [(u'135', QgsPoint(135, 35)), (u'136', QgsPoint(136, 35)), (u'137', QgsPoint(137, 35)) ]
-width = 2000.
-height = width * outputSize.width() / outputSize.height()
+# Size of extent and rotation
+width = 10000.
+height = width * outputSize.height() / outputSize.width()
 rotation = 0
 
 # Output filename template
-path_tmpl = "D:/output_places/{0}.html"
-
-wgs84 = QgsCoordinateReferenceSystem(4326)
-pmercator = QgsCoordinateReferenceSystem(3857)
-transform = QgsCoordinateTransform(wgs84, pmercator)
+path_tmpl = "D:/output_scenes/{0}.html"
 
 for name, point in places:
   # Coordinate transformation
@@ -82,5 +87,4 @@ for name, point in places:
 
 # TODO
 
-* into UTM projection
 * api.Exporter class and smaller export code
