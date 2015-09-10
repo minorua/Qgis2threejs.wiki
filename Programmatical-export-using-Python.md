@@ -63,3 +63,12 @@ for name, point in places:
   if exporter.export(filepath, openBrowser=False) == Exporter.NO_ERROR:
     print "{0} has been exported to {1}".format(name, filepath)
 ```
+
+Exported scene examples:
+
+* [Kyoto](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Kyoto.html)
+* [Osaka](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Osaka.html)
+* [Nara](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Nara.html)
+* [Ehime](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Ehime.html)
+
+ Sources: Geospatial Information Authority of Japan. [GSI Tiles](http://portal.cyberjapan.jp/help/development/) (Orthophoto and elevation tile)  
