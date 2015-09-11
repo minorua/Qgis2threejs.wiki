@@ -13,9 +13,10 @@ Procedure:
 4. Open the plugin dialog again. Click the settings button at the bottom-left corner, and then save the export settings to a file (file extension is `.qto3settings`).
 
 ### Step 2
-You are ready to play with Python. Let's open the QGIS Python console. Maybe you need QGIS whose version >= 2.6???
+You are ready to play with Python. Let's open the QGIS Python console (you need QGIS version 2.4 or later).
 
 ```Python
+from PyQt4.QtCore import QSize
 from qgis.core import QgsCoordinateReferenceSystem, QgsCoordinateTransform, QgsPoint
 from Qgis2threejs.api import Exporter
 
@@ -36,39 +37,47 @@ wgs84 = QgsCoordinateReferenceSystem(4326, QgsCoordinateReferenceSystem.EpsgCrsI
 utm53 = QgsCoordinateReferenceSystem(3099, QgsCoordinateReferenceSystem.EpsgCrsId)
 transform = QgsCoordinateTransform(wgs84, utm53)
 
-# Make sure that project CRS is EPSG:3099
+# Make sure that map canvas CRS is EPSG:3099
 canvas = iface.mapCanvas()
 canvas.setCrsTransformEnabled(True)
 canvas.setDestinationCrs(utm53)
 
+# Get map settings from the map canvas
+mapSettings = canvas.mapSettings()
+
 # Canvas size (base image size)
-canvasWidth, canvasHeight = 600, 600
+canvasSize = QSize(600, 600)
+mapSettings.setOutputSize(canvasSize)
 
 # Size of extent, and rotation
 width = 10000.
-height = width * canvasHeight / canvasWidth
+height = width * canvasSize.height() / canvasSize.width()
 rotation = 0
 
 # Create an exporter
 exporter = Exporter(iface, settingsPath)
-exporter.setCanvasSize(canvasWidth, canvasHeight)
+exporter.setMapSettings(mapSettings)
 
 for name, point in places:
-  # Output html file path
-  filepath = path_tmpl.format(name)
   # Coordinate transform
   center = transform.transform(point)
+  # Set extent
   exporter.setExtent(center, width, height, rotation)
+  # Output HTML file path
+  filepath = path_tmpl.format(name)
   # Export
-  if exporter.export(filepath, openBrowser=False) == Exporter.NO_ERROR:
+  err = exporter.export(filepath, openBrowser=False)
+  if err == Exporter.NO_ERROR:
     print "{0} has been exported to {1}".format(name, filepath)
+  else:
+    print "Failed to export {0}: {1}".format(name, err)
 ```
 
 Exported scene examples:
 
-* [Kyoto](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Kyoto.html)
-* [Osaka](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Osaka.html)
-* [Nara](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Nara.html)
-* [Ehime](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Ehime.html)
+* [Kyoto](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Kyoto.html), 
+[Osaka](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Osaka.html), 
+[Nara](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Nara.html), 
+[Ehime](https://dl.dropboxusercontent.com/u/21526091/qgis-plugins/samples/python_export/pref_offices/Ehime.html)
 
- Sources: Geospatial Information Authority of Japan. [GSI Tiles](http://portal.cyberjapan.jp/help/development/) (Orthophoto and elevation tile)  
+Sources: Geospatial Information Authority of Japan. [GSI Tiles](http://portal.cyberjapan.jp/help/development/) (Orthophoto and elevation tile)  
