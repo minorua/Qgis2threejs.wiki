@@ -46,7 +46,7 @@ canvas.setDestinationCrs(utm53)
 mapSettings = canvas.mapSettings()
 
 # Canvas size (base image size)
-canvasSize = QSize(600, 600)
+canvasSize = QSize(512, 512)
 mapSettings.setOutputSize(canvasSize)
 
 # Size of extent, and rotation
