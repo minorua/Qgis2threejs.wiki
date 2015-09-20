@@ -1,5 +1,7 @@
 # Qgis2threejs plugin
 
+This documentation is moving to [readthedocs](http://qgis2threejs.readthedocs.org/).
+
 ## Demos
 
 [Demos](Demos)
