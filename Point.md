@@ -135,9 +135,6 @@ Disk with specified radius, orientation, color and transparency
 
 </td></tr></table>
 
-Image was created with [GSI Tiles](http://portal.cyberjapan.jp/help/development/) (gazo1, dem).
-
-
 
 ## <a name="Icon"/> Icon
 
