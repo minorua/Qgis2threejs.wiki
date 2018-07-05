@@ -1,7 +1,18 @@
-Qgis2threejs version 2.0 released!
+## Qgis2threejs version 2.0 released!
 
-Now Qgis2threejs exporter has preview!
+## Now Qgis2threejs exporter has a preview!
 ![exporter window](images/exporter.png)
 
-Supporting glTF file export!
+## glTF file export supported!
+
+### three.js editor
 ![three.js editor](images/threejs_editor.png)
+
+[three.js editor](https://threejs.org/editor/)
+
+### Blender
+![Blender](images/blender.png)
+
+[Blender](https://www.blender.org/) 2.79 and [Blender glTF 2.0 Importer](https://github.com/ksons/gltf-blender-importer) v.0.3.0
+
+Created with GSI Tiles (ort) and Fundamental Geospatial Data (BuildingArea) produced by Geospatial Information Authority of Japan.
