@@ -13,6 +13,6 @@
 ### Blender
 ![Blender](images/blender.png)
 
-[Blender](https://www.blender.org/) 2.79 and [Blender glTF 2.0 Importer](https://github.com/ksons/gltf-blender-importer) v.0.3.0
+[Blender](https://www.blender.org/) 2.79 and [glTF 2.0 Importer](https://github.com/ksons/gltf-blender-importer) v.0.3.0
 
-Created with GSI Tiles (ort) and Fundamental Geospatial Data (BuildingArea) produced by Geospatial Information Authority of Japan.
+Created with GSI Tiles (ort) and Fundamental Geospatial Data (BuildingArea) produced by Geospatial Information Authority of Japan, and SRTM elevation data.
