@@ -1,4 +1,4 @@
-In QGIS 3.36 or later, Qt WebEngine view, which is based on Chromium browser, can be used with Qgis2threejs plugin.
+In QGIS 3.36 or a later version, Qt WebEngine view, which is based on Chromium browser, can be used with Qgis2threejs plugin.
 
 If PyQt-WebEngine is not installed, you will need to install it.
 
