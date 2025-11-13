@@ -29,6 +29,8 @@ Follow the steps below to install or update the required packages inside the QGI
    - `QGIS-LTR.app` (Long Term Release)
    - `QGIS.app` (Latest version)
 
+   If your QGIS application name is QGIS.app, replace QGIS-LTR.app with QGIS.app in the commands below.
+
 3. Uninstall old PyQt5 packages:
 
    `/Applications/QGIS-LTR.app/Contents/MacOS/bin/pip3 uninstall PyQt5`
@@ -36,6 +38,8 @@ Follow the steps below to install or update the required packages inside the QGI
 4. Install the required packages:
 
    `/Applications/QGIS-LTR.app/Contents/MacOS/bin/pip3 install PyQt5 PyQtWebEngine`
+
+**Note:** The above procedure reflects the installation method as confirmed in November 2025. For more details, please refer to [Issue #327](https://github.com/minorua/Qgis2threejs/issues/376)
 
 ### Notes
 
