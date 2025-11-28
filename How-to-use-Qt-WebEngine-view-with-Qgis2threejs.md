@@ -2,23 +2,23 @@ In QGIS 3.36 or later, the **Qt WebEngine** view — which is based on Chromium 
 
 If **PyQt-WebEngine** is not installed, you will need to install it first.
 
-### Installing PyQt-WebEngine
+## Installing PyQt-WebEngine
 
-#### Using the OSGeo4W Installer
+### Using the OSGeo4W Installer
 
 1. Select **Advanced Install**.
 2. On the **Select Packages** screen, find `python3-pyqtwebengine` package, and click the **skip** text to choose the latest version.
 3. Click the **Next** button, then proceed with the installation.
 
-#### Using OSGeo4W Shell
+**Note:**
+As of November 2025, OSGeo4W does not provide the package `python3-pyqt6.qtwebengine`.
+Only PyQt5-based package `python3-pyqtwebengine` may be available.
 
-`pip install PyQtWebEngine`
-
-#### On Debian/Ubuntu
+### On Debian/Ubuntu
 
 `sudo apt install python3-pyqt5.qtwebengine`
 
-#### On macOS
+### On macOS
 
 On macOS, official QGIS distributions may include an outdated version of **PyQt5**, which can prevent Qgis2threejs from running properly.
 Follow the steps below to install or update the required packages inside the QGIS bundled Python environment.
@@ -41,7 +41,7 @@ Follow the steps below to install or update the required packages inside the QGI
 
 **Note:** The above procedure reflects the installation method as confirmed in November 2025. For more details, please refer to [Issue #327](https://github.com/minorua/Qgis2threejs/issues/376)
 
-### Notes
+## Notes
 
 - When **PyQt-WebEngine** is available, a new item named **"Qgis2threejs Exporter (WebEngine)"** will appear under the **Web — Qgis2threejs** submenu.
 - In **Qgis2threejs version 2.8**, if PyQt-WebEngine is available, clicking the **Qgis2threejs** toolbar icon will launch the exporter using the **WebEngine** view. However, after you launch the exporter by selecting "Qgis2threejs Exporter (WebKit)" from the menu, the last-used web view will be used.
