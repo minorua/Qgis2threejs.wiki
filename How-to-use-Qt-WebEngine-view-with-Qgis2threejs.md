@@ -10,13 +10,17 @@ If **PyQt-WebEngine** is not installed, you will need to install it first.
 2. On the **Select Packages** screen, find `python3-pyqtwebengine` package, and click the **skip** text to choose the latest version.
 3. Click the **Next** button, then proceed with the installation.
 
-**Note:**
+**Note:**  
 As of November 2025, OSGeo4W does not provide the package `python3-pyqt6.qtwebengine`.
 Only PyQt5-based package `python3-pyqtwebengine` may be available.
 
 ### On Debian/Ubuntu
 
 `sudo apt install python3-pyqt5.qtwebengine`
+
+**Note:**  
+`python3-pyqt5.qtwebengine` version **5.15.6** or later is required.
+On some distributions (e.g. Ubuntu 22.04), the version provided by the system package manager may be older and does not meet this requirement.
 
 ### On macOS
 
@@ -39,7 +43,8 @@ Follow the steps below to install or update the required packages inside the QGI
 
    `/Applications/QGIS-LTR.app/Contents/MacOS/bin/pip3 install PyQt5 PyQtWebEngine`
 
-**Note:** The above procedure reflects the installation method as confirmed in November 2025. For more details, please refer to [Issue #327](https://github.com/minorua/Qgis2threejs/issues/376)
+**Note:**  
+The above procedure reflects the installation method as confirmed in November 2025. For more details, please refer to [Issue #327](https://github.com/minorua/Qgis2threejs/issues/376)
 
 ## Notes
 
