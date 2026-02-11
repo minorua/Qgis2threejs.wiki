@@ -45,8 +45,3 @@ Follow the steps below to install or update the required packages inside the QGI
 
 **Note:**  
 The above procedure reflects the installation method as confirmed in November 2025. For more details, please refer to [Issue #327](https://github.com/minorua/Qgis2threejs/issues/376)
-
-## Notes
-
-- When **PyQt-WebEngine** is available, a new item named **"Qgis2threejs Exporter (WebEngine)"** will appear under the **Web — Qgis2threejs** submenu.
-- In **Qgis2threejs version 2.8**, if PyQt-WebEngine is available, clicking the **Qgis2threejs** toolbar icon will launch the exporter using the **WebEngine** view. However, after you launch the exporter by selecting "Qgis2threejs Exporter (WebKit)" from the menu, the last-used web view will be used.
