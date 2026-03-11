@@ -11,8 +11,7 @@ If **PyQt-WebEngine** is not installed, you will need to install it first.
 3. Click the **Next** button, then proceed with the installation.
 
 **Note:**  
-As of November 2025, OSGeo4W does not provide the package `python3-pyqt6.qtwebengine`.
-Only PyQt5-based package `python3-pyqtwebengine` may be available.
+**QGIS 4.0**, released in March 2026, is based on **Qt6**. However, the PyQt-WebEngine package for Qt6 is currently not provided in OSGeo4W. The available `python3-pyqtwebengine` package is based on PyQt5. Therefore, in QGIS 4.0 installed via OSGeo4W, the preview function that relies on Qt WebEngine is not available. The export function can still be used.
 
 ### On Debian/Ubuntu
 
