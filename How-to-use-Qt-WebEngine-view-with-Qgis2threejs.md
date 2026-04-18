@@ -9,10 +9,11 @@ Currently, the preview feature in Qgis2threejs behaves as follows:
 
 Even when using the `python3-pyqt6-webengine` package distributed via OSGeo4W,
 WebGL is not enabled in QWebEngineView within the QGIS environment. Therefore, the preview feature cannot function.
-The export function can still be used.
 
 In addition, the PyQt6 WebEngine view has not been confirmed to work on any operating system or distribution.
 For more details, see Issue [#413](https://github.com/minorua/Qgis2threejs/issues/413).
+
+The export function can still be used.
 
 ## Using Qt WebEngine in QGIS
 
