@@ -8,7 +8,7 @@ In QGIS 3.36 or later, the **Qt WebEngine** view — which is based on Chromium 
 When QGIS 4.x is installed using OSGeo4W or the standard package manager on Ubuntu, the `python3-pyqt6-webengine` package is installed automatically,
 so no additional package installation is required.
 
-If preview functionality is unavailable, the only item shown in the QGIS menu under **Web / Qgis2threejs** is **Qgis2threejs Exporter (No preview)**.
+If preview functionality is unavailable, the only item shown in the QGIS menu under **Web > Qgis2threejs** is **Qgis2threejs Exporter (No preview)**.
 
 
 ## Installing PyQt5-WebEngine for QGIS 3.x (x >= 36)
