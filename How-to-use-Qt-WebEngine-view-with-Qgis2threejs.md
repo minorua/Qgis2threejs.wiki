@@ -1,27 +1,17 @@
-## Qt WebEngine Support Status
-
-**Important:**
-
-Currently, the preview feature in Qgis2threejs behaves as follows:
-
-- **PyQt5 WebEngine view → Works**
-- **PyQt6 WebEngine view → Does not work**
-
-Even when using the `python3-pyqt6-webengine` package distributed via OSGeo4W,
-WebGL is not enabled in QWebEngineView within the QGIS environment. Therefore, the preview feature cannot function.
-
-In addition, the PyQt6 WebEngine view has not been confirmed to work on any operating system or distribution.
-For more details, see Issue [#413](https://github.com/minorua/Qgis2threejs/issues/413).
-
-The export function can still be used.
-
 ## Using Qt WebEngine in QGIS
 
 In QGIS 3.36 or later, the **Qt WebEngine** view — which is based on Chromium browser — can be used with Qgis2threejs plugin.
 
-However, in practice, this is currently only usable with PyQt5.
 
-## Installing PyQt-WebEngine
+## Installing PyQt6-WebEngine for QGIS 4.x
+
+When QGIS 4.x is installed using OSGeo4W or the standard package manager on Ubuntu, the `python3-pyqt6-webengine` package is installed automatically,
+so no additional package installation is required.
+
+If preview functionality is unavailable, the only item shown in the QGIS menu under **Web / Qgis2threejs** is **Qgis2threejs Exporter (No preview)**.
+
+
+## Installing PyQt5-WebEngine for QGIS 3.x (x >= 36)
 
 ### Using the OSGeo4W Installer
 
@@ -35,7 +25,7 @@ However, in practice, this is currently only usable with PyQt5.
 
 **Note:**  
 `python3-pyqt5.qtwebengine` version **5.15.6** or later is required.
-On some distributions (e.g. Ubuntu 22.04), the version provided by the system package manager may be older and does not meet this requirement.
+On some distributions (e.g. Ubuntu 22.04), the version provided by the system package manager may be older and may not satisfy this requirement.
 
 ### On macOS
 
